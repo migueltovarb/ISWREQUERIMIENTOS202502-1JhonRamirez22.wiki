@@ -35,6 +35,5 @@ Una empresa desea digitalizar el control de su inventario para saber en tiempo r
 | **RNF9** | El sistema debe implementar autenticación segura mediante usuario y contraseña cifrada. |
 | **RNF10** | El sistema debe permitir auditoría de acciones realizadas por los usuarios (registro de logs). |
 | **RNF11** | La interfaz debe ser adaptable (responsive) y accesible desde dispositivos móviles. |
-| **RNF12** | El sistema debe permitir conexión con dispositivos de lectura de código de barras (escáner). |
 
 
