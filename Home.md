@@ -69,8 +69,6 @@ Su labor se centró en la aplicación de metodologías de ingeniería de requisi
 Contacto: jhon.ramirezpo@campusucc.edu.co
 
 
-### Exploración del proyecto
 
-Se invita a los lectores a revisar la documentación completa disponible en este repositorio, donde se presenta el proceso detallado desde la concepción del sistema hasta la elaboración final de sus artefactos técnicos y funcionales. El sistema está disponible en: [URL del sistema]
 
 
