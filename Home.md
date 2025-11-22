@@ -68,6 +68,8 @@ Su labor se centró en la aplicación de metodologías de ingeniería de requisi
 
 Contacto: jhon.ramirezpo@campusucc.edu.co
 
+Se invita a los lectores a revisar la documentación completa disponible en este repositorio, donde se presenta el proceso detallado desde la concepción del sistema hasta la elaboración final de sus artefactos técnicos y funcionales, la carpeta con los archivos de la aplicación es: [Plataforma de Gestión de Inventario para Almacén](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1JhonRamirez22/tree/main/DJANGO%20-%20PLATAFORMA%20GESTION%20DE%20INVENTARIO%20PARA%20UN%20ALMACEN)
+
 
 
 
